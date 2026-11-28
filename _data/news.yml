@@ -1,3 +1,11 @@
+- date: '2026.11.19'
+  datetime: 2026-11-19
+  text:
+    en: 'Our group attended PRICAI 2026 in Guangzhou and gave an oral presentation on SemFaith, a framework for diagnosing semantic faithfulness in LLM-generated classical-to-modern Chinese restatements.'
+    zh: '课题组赴广州参加 PRICAI 2026 并作 SemFaith 口头报告，介绍大语言模型古文今译的语义忠实性诊断研究。'
+  url:
+    en: /news/pricai-2026-guangzhou/
+    zh: /zh/news/pricai-2026-guangzhou/
 - date: '2026.10.23'
   datetime: 2026-10-23
   text:
@@ -9,8 +17,8 @@
 - date: '2026.08'
   datetime: 2026-08
   text:
-    en: 'Our paper “SemFaith: Evaluating Semantic Faithfulness of LLM-Generated Classical-to-Modern Chinese Restatements” has been accepted by the 23rd Pacific Rim International Conference on Artificial Intelligence (PRICAI 2026, CCF C).'
-    zh: '论文《SemFaith: Evaluating Semantic Faithfulness of LLM-Generated Classical-to-Modern Chinese Restatements》已被第23届环太平洋国际人工智能会议（PRICAI 2026，CCF C）录用。'
+    en: 'Our paper “SemFaith: Diagnosing Semantic Faithfulness of LLM-Generated Classical-to-Modern Chinese Restatements” has been accepted by the 23rd Pacific Rim International Conference on Artificial Intelligence (PRICAI 2026, CCF C).'
+    zh: '论文《SemFaith: Diagnosing Semantic Faithfulness of LLM-Generated Classical-to-Modern Chinese Restatements》已被第23届环太平洋国际人工智能会议（PRICAI 2026，CCF C）录用。'
   paper:
     en: /publication/semfaith-pricai-2026
     zh: /zh/publication/semfaith-pricai-2026

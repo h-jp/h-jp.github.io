@@ -53,7 +53,7 @@ v2.0 继承 v1.1 已确认的文案、正文排版与公开范围，纳入 Stude
 | 本科生与硕士生培养、学生成果、招生要求 | `_data/students.yml` |
 | 六门已有课程、一门计划开设课程及中英文介绍 | `_data/courses.yml` |
 | 两个脱敏在研项目 | `_data/projects.yml` |
-| 三条近期动态与五条历史动态 | `_data/news.yml` |
+| 三条近期动态与六条历史动态 | `_data/news.yml` |
 | 界面用语与栏目摘要 | `_data/labels.yml`、`_data/descriptions.yml` |
 | 论文原始记录、代表作选择、中文摘要 | `_publications/` |
 | 中文论文详情入口 | `_pages/zh/papers/`，通过 `pub_id` 复用论文数据 |
@@ -64,9 +64,11 @@ v2.0 继承 v1.1 已确认的文案、正文排版与公开范围，纳入 Stude
 
 代表论文采用 `selected: true` 与 `selected_order`，首页和 Publications 共用同一列表。当前仅 TraceCoder 与 TOSEM 两篇，顺序固定。论文作者、DOI、年份放在各自正式记录中，中文详情不重复维护这些事实。
 
-SemFaith 已于 2026 年 8 月被 PRICAI 2026（CCF C）录用，科研论文动态按用户确认的时间先后排列为 SemFaith、TOSEM 和 TraceCoder。新增双语详情和完整摘要，通过动态中的“More / 更多”链接进入；`selected: false`，不增加代表作数量。录用时间仅精确到月，使用 `accepted_month` 与对应语言的 `acceptance`，不填补具体日期。作者、DOI、卷页信息尚未提供；录用状态的详情页不生成正式引用区块。英文摘要保留用户原文，仅转换 LaTeX 样式并分段，中文对应保留检查器依赖和人工校准限制。会议名称据[官网](https://2026.pricai.org/)，CCF C 与用户资料及[会议征稿通知](https://2026.pricai.org/files/CFP_PRICAI2026_scnu.pdf)一致。
+SemFaith 已于 2026 年 8 月被 PRICAI 2026（CCF C）录用，科研论文动态按用户确认的时间先后排列为 SemFaith、TOSEM 和 TraceCoder。双语详情和完整摘要通过动态中的“More / 更多”链接进入；`selected: false`，不增加代表作数量。录用时间仅精确到月，使用 `accepted_month` 与对应语言的 `acceptance`，不填补具体日期。2026-11-29 根据用户提供的 `paper_1835.pdf`、报告 PPT 和[官方议程](https://2026.pricai.org/program/paper-sessions)，将题名同步为 “SemFaith: Diagnosing Semantic Faithfulness of LLM-Generated Classical-to-Modern Chinese Restatements”，补全论文作者，并以该 PDF 的摘要更新中英文内容。摘要包括两个检查器的比较和已完成的分层人工校准，同时保留检查器依赖及小样本限制；不再沿用“待人工校准”的早期描述。DOI 和卷页信息仍未提供，不推定论文集出版状态；录用状态的详情页不生成正式引用区块。会议名称据[官网](https://2026.pricai.org/)，CCF C 与用户资料及[会议征稿通知](https://2026.pricai.org/files/CFP_PRICAI2026_scnu.pdf)一致。
 
-2026-10-23 新增双语博文《如果创意和实现都来自AI，人类的价值在哪里？》，英文题为 “If AI Can Supply Both Ideas and Results, Where Does Human Value Lie?”，配有“相册与生活”“共同参与未来”两幅插画。正文区分成果贡献、市场价值、人生意义与人的尊严，正面讨论AI可能在判断和价值讨论中更强的情形，并提出个人与社会层面的行动方向；中英文共用固定留言 ID。News 仅保留一条最新博客动态，其余均为论文动态；更新博客推荐时替换原博客动态，历史博文继续从 Blog 访问。首页与 News 的近期三条依次为该博文、SemFaith 和 TOSEM，TraceCoder 位于归档。动态按 `_data/news.yml` 中的顺序展示；博客等内容使用双语 `url` 字段，论文继续使用双语 `paper` 字段，行末“More / 更多”进入当前语言的对应正文。
+2026-10-23 新增双语博文《如果创意和实现都来自AI，人类的价值在哪里？》，英文题为 “If AI Can Supply Both Ideas and Results, Where Does Human Value Lie?”，配有“相册与生活”“共同参与未来”两幅插画。正文区分成果贡献、市场价值、人生意义与人的尊严，正面讨论AI可能在判断和价值讨论中更强的情形，并提出个人与社会层面的行动方向；中英文共用固定留言 ID。News 仅保留一条最新博客动态，其余为论文及参会动态；更新博客推荐时替换原博客动态，历史博文继续从 Blog 访问。动态按 `_data/news.yml` 中的顺序展示；博客和参会报道使用双语 `url` 字段，论文继续使用双语 `paper` 字段，行末“More / 更多”进入当前语言的对应正文。
+
+2026-11-29 新增课题组赴广州参加 PRICAI 2026 并作 SemFaith 口头报告的双语报道，动态日期按报告日记为 `2026.11.19`。会议于 11 月 16–20 日举行，官方议程将论文 1835 列入 11 月 19 日 F20.6 分会场，与 PPT 和现场照片一致。报道位于 `/news/pricai-2026-guangzhou/` 及 `/zh/news/pricai-2026-guangzhou/`，使用 `news-article` 版式及既有 840 像素阅读宽度，属于 News，不计入 Blog，也不新增博客评论。首页与 News 近期三条依次为参会报道、最新博文和 SemFaith 录用动态；TOSEM、TraceCoder 等六条进入归档。现场照片保留完整 4∶3 画面，以 768、1280、1680 像素 WebP 和 1680 像素渐进式 JPEG 提供，随屏宽自适应显示。WebP 约为 46、99、152 KiB；页面不加载约 5 MB 的原图。中英文共用图片，分别提供替代文本和图注。原始 PPT、照片、PDF 及来源核对记录不随报道公开。
 
 项目题名是已经脱敏的最终文本。中英文第一项各有两处 `[MASK]`，第二项各有三处；保留字面标记，不恢复省略词，不添加能反推省略词的摘要或元信息。
 
@@ -118,7 +120,7 @@ Students 的培养与招生正文使用页面内容区的完整宽度；成果�
 
 ## More 与归档
 
-- News 主列表保留最近三条，页底 More 进入 `/news/archive/`。归档当前为五条，首先是日期为 `2026.04` 的 TraceCoder；其余四条从原目录备份恢复，原资料只有年份，继续仅显示年份，不补造月份。
+- News 主列表保留最近三条，页底 More 进入 `/news/archive/`。归档当前为六条，依次为日期为 `2026.08` 的 TOSEM、`2026.04` 的 TraceCoder，以及四条从原目录备份恢复的论文动态；后四条原资料只有年份，继续仅显示年份，不补造月份。
 - Research 的 Research group 标题行右侧放置 More，指向 `https://csma-research-group.github.io`；不再重复设置底部研究组入口。
 - Projects 只展示 `state: ongoing` 的在研项目；页底 More 进入 `/projects/archive/`。历史项目尚无可用的名称、年份和状态清单，页面暂显示待补充。以后在 `_data/projects.yml` 中增加 `state: archived` 的完整双语记录即可显示；旧研究系统不直接当作已结项项目。
 - Publications 使用“近期代表性会议与期刊论文”的概述，不显示作品数量。页底 More 进入 `/publications/archive/`，展示其余六项成果，SemFaith 保留录用状态和 2026 年 8 月时间，不补造 DOI 或作者。
@@ -177,7 +179,7 @@ git diff --check
 bundle exec ruby scripts/verify_site.rb _site /tmp/homepage-site-audit.json
 ```
 
-当前构建包含 114 个页面（57 对语言页面，含两个错误页）与 7 个历史跳转页，中英文均已开放。包含 12 个归档页面和 14 个课程页面。维护后重新检查内容数、语言对应关系、链接、脱敏及删除页面是否残留。浏览器重点检查主栏目与归档在 320、390、768、1024、1280、1440 像素下的排版，以及手机菜单、More 和语言切换；照片还需检查不同像素密度下的候选文件和 JPEG 后备图，确认未请求母版。
+当前构建包含 116 个页面（58 对语言页面，含两个错误页）与 7 个历史跳转页，中英文均已开放。包含 12 个归档页面、14 个课程页面和 2 个参会报道页面。维护后重新检查内容数、语言对应关系、链接、脱敏及删除页面是否残留。浏览器重点检查主栏目与归档在 320、390、768、1024、1280、1440 像素下的排版，以及手机菜单、More 和语言切换；照片还需检查不同像素密度下的候选文件和 JPEG 后备图，确认未请求母版。
 
 默认构建用于验证完整双语内容。如需验证语言关闭后的回退状态，可在站点目录之外新建包含 `chinese_enabled: false`、`chinese_blog_enabled: true` 的 YAML 配置，再使用独立构建目录：
 
