@@ -276,9 +276,11 @@ end
 ['/','/zh/','/news/','/zh/news/'].each do |url|
   doc = html.fetch(resolve.call(url, File.join(root,'index.html')).first)
   next if doc.at_css('.language-notice')
-  latest_blog_title = url.start_with?('/zh') ? '如果创意和实现都来自AI，人类的价值在哪里？' : 'If AI Can Supply Both Ideas and Results, Where Does Human Value Lie?'
-  check.call(doc.css('.news-list time').map(&:text) == ['2026.11.19','2026.10.23','2026.08'], "News order: #{url}")
-  check.call(doc.css('.news-list li').map(&:text).zip(['PRICAI 2026',latest_blog_title,'SemFaith']).all? { |item, title| item.include?(title) }, "News sequence: #{url}")
+  language = url.start_with?('/zh') ? 'zh' : 'en'
+  latest_post = post_data.select { |post| post['lang'] == language }.max_by { |post| post['date'] }
+  check.call(doc.css('.news-list time').map(&:text) == [latest_post['date'].strftime('%Y.%m.%d'), '2026.11.19', '2026.08'], "News order: #{url}")
+  check.call(doc.css('.news-list li').map(&:text).zip([latest_post['title'], 'PRICAI 2026', 'SemFaith']).all? { |item, title| item.include?(title) }, "News sequence: #{url}")
+  check.call(doc.css('.news-list a[href^="/posts/"]').map { |link| link['href'] } == [latest_post['permalink']], "Sole blog link in recent news: #{url}")
 end
 prefixes = chinese_enabled ? ['', '/zh'] : ['']
 blog_settings = load_yaml.call(File.join(source, '_data/blog.yml'))
@@ -296,6 +298,7 @@ prefixes.each do |prefix|
   group = page_doc.call('/research/').css('.research-group .section-heading a')
   check.call(group.size == 1 && group.first['href'] == 'https://csma-research-group.github.io', "Research group More link: #{prefix}")
   news_archive = page_doc.call('/news/archive/')
+  check.call(news_archive.css('.news-list a[href^="/posts/"]').empty?, "No superseded blog recommendations in archived news: #{prefix}")
   check.call(news_archive.css('.news-list li').size == 6 && news_archive.at_css('.news-list li').text.include?('Cross-Model Collaboration') && news_archive.css('.news-list time').map(&:text) == ['2026.08','2026.04'] && news_archive.css('.news-date').map(&:text) == %w[2026 2025 2024 2024], "News archive and date precision: #{prefix}")
   paper_archive = page_doc.call('/publications/archive/')
   check.call(paper_archive.css('.paper-item').size == 6 && paper_archive.at_css('.paper-item').text.include?('SemFaith') && paper_archive.at_css('.paper-status time')&.[]('datetime') == '2026-08', "Publication archive and acceptance: #{prefix}")

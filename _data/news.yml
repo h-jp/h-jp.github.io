@@ -1,3 +1,11 @@
+- date: '2026.12.11'
+  datetime: 2026-12-11
+  text:
+    en: '“In an Age of Opportunity, Beware of Opportunism” grew out of several months of supervising student research. When AI helps us finish a project, what have we learned to do for ourselves?'
+    zh: '新博文《在一个充满机会的时代，警惕机会主义》记下了我近几个月指导学生科研的感触。当 AI 帮我们交出一份又一份报告，我们能否用自己的话讲清正在研究的问题？'
+  url:
+    en: /posts/2026/12/research-opportunity-and-opportunism/
+    zh: /posts/2026/12/research-opportunity-and-opportunism-zh/
 - date: '2026.11.19'
   datetime: 2026-11-19
   text:
@@ -6,14 +14,6 @@
   url:
     en: /news/pricai-2026-guangzhou/
     zh: /zh/news/pricai-2026-guangzhou/
-- date: '2026.10.23'
-  datetime: 2026-10-23
-  text:
-    en: 'New illustrated essay “If AI Can Supply Both Ideas and Results, Where Does Human Value Lie?” explores dignity, learning, and participation in a future where AI may surpass human judgment.'
-    zh: '新博文《如果创意和实现都来自AI，人类的价值在哪里？》：当AI可能连判断也更强，人的尊严、学习与共同参与，如何支撑值得过的生活？'
-  url:
-    en: /posts/2026/10/human-value-in-the-ai-age/
-    zh: /posts/2026/10/human-value-in-the-ai-age-zh/
 - date: '2026.08'
   datetime: 2026-08
   text:
