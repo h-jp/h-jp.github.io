@@ -28,11 +28,11 @@ bio:
     of China, served as a major contributor to three General Program projects funded by the same foundation
     and one project supported by the National Social Science Fund of China, and led five provincial or ministerial
     research projects. He has published nearly 20 academic papers, filed more than 10 national invention patent
-    applications, and registered more than 10 software copyrights. He has been invited to review for international
-    conferences including AAAI, EMNLP, NLPCC, and PRICAI, and journals including ACM TKDD, ACM TALLIP, and
-    Journal of Software.
-  zh: 黄江平，重庆邮电大学教师、硕士生导师。获武汉大学博士学位，曾在新加坡南洋理工大学从事博士后研究。先后参与国家自然科学基金重点项目1项，主研国家自然科学基金面上项目3项、国家社科基金项目1项，主持省部级项目5项。发表学术论文近20篇，申请国家发明专利10余项，登记软件著作权10余项。受邀担任AAAI、EMNLP、NLPCC、PRICAI等国际会议以及ACM
-    TKDD、ACM TALLIP、软件学报等期刊审稿人。
+    applications, and registered more than 10 software copyrights. He has served as an invited reviewer for
+    international conferences including AAAI, EMNLP, NLPCC, and PRICAI, and journals including ACM TOSEM,
+    IPM, ACM TKDD, ACM TALLIP, and Journal of Software.
+  zh: 黄江平，重庆邮电大学教师、硕士生导师。获武汉大学博士学位，曾在新加坡南洋理工大学从事博士后研究。先后参与国家自然科学基金重点项目1项，主研国家自然科学基金面上项目3项、国家社科基金项目1项，主持省部级项目5项。发表学术论文近20篇，申请国家发明专利10余项，登记软件著作权10余项。受邀为AAAI、EMNLP、NLPCC、PRICAI等国际会议以及ACM
+    TOSEM、IPM、ACM TKDD、ACM TALLIP、《软件学报》等期刊审稿。
 email: huangjp@cqupt.edu.cn
 weibo: https://weibo.com/jiangpinghuang
 group:
@@ -68,8 +68,8 @@ positions:
     en: Postdoctoral Research Fellow
     zh: 博士后
 service:
-  en: Invited reviewer for AAAI, EMNLP, NLPCC, PRICAI, ACM TKDD, ACM TALLIP, and Journal of Software.
-  zh: 受邀担任AAAI、EMNLP、NLPCC、PRICAI等国际会议，以及ACM TKDD、ACM TALLIP和《软件学报》等期刊的审稿人。
+  en: Invited reviewer for AAAI, EMNLP, NLPCC, PRICAI, ACM TOSEM, IPM, ACM TKDD, ACM TALLIP, and Journal of Software.
+  zh: 受邀担任AAAI、EMNLP、NLPCC、PRICAI等国际会议以及ACM TOSEM、IPM、ACM TKDD、ACM TALLIP和《软件学报》等期刊的审稿人。
 research:
 - id: artificial-intelligence
   title:
